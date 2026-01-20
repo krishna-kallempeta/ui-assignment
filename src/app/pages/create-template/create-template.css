@@ -1,0 +1,71 @@
+.create-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* TOP FORM */
+.top-form {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.primary-btn {
+  background: #d46a2e;
+  color: white;
+}
+
+/* MAIN AREA */
+.main-area {
+  display: flex;
+  gap: 16px;
+  height: 400px;
+}
+
+.left-panel,
+.right-panel {
+  background: white;
+  padding: 16px;
+  border: 1px solid #ddd;
+}
+
+.left-panel {
+  width: 30%;
+}
+
+.right-panel {
+  flex: 1;
+}
+
+.panel-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tree {
+  list-style: none;
+  padding-left: 0;
+}
+
+.tree li {
+  padding: 6px;
+  border-bottom: 1px solid #eee;
+}
+
+/* PREVIEW */
+.preview-box {
+  height: 100%;
+  border: 1px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+
+/* ACTION BUTTONS */
+.action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

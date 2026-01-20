@@ -1,0 +1,36 @@
+<!-- TOP HEADER -->
+<mat-toolbar class="top-bar">
+  <div class="logo">LOGO</div>
+
+  <div class="steps">
+    <span class="step active">1 Product Info</span>
+    <span class="step">2 Manage Document</span>
+    <span class="step">3 eCTD Submission</span>
+    <span class="step">4 Validation</span>
+    <span class="step">5 Dispatch</span>
+  </div>
+
+  <div class="user">
+    <span>Paul Rudd</span>
+  </div>
+</mat-toolbar>
+
+<!-- BODY -->
+<div class="layout">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <ul>
+      <li>Configurations</li>
+      <li class="active" routerLink="/templates">Templates</li>
+      <li>Document Prep</li>
+      <li>Products</li>
+      <li>Applications</li>
+      <li>Sequences</li>
+    </ul>
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

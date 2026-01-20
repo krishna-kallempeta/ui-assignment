@@ -1,0 +1,48 @@
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+}
+
+.login-card {
+  background: white;
+  padding: 32px;
+  width: 360px;
+  border-radius: 4px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 16px;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.info-box {
+  background: #fdecea;
+  color: #b71c1c;
+  padding: 8px;
+  font-size: 12px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.sign-in-btn {
+  width: 100%;
+  background: #d46a2e;
+  color: white;
+}
+
+.login-footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #666;
+}

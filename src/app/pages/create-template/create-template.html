@@ -1,0 +1,57 @@
+<div class="create-container">
+
+  <!-- TOP FORM -->
+  <div class="top-form">
+    <mat-form-field appearance="outline">
+      <mat-label>Template Name</mat-label>
+      <input matInput placeholder="Enter template name" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Region</mat-label>
+      <mat-select>
+        <mat-option value="USA">USA</mat-option>
+        <mat-option value="Europe">Europe</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <button mat-raised-button class="primary-btn">
+      Create Structure
+    </button>
+  </div>
+
+  <!-- MAIN AREA -->
+  <div class="main-area">
+
+    <!-- LEFT TREE -->
+    <div class="left-panel">
+      <p class="panel-title">Structure</p>
+      <ul class="tree">
+        <li>Module 1</li>
+        <li>Module 2</li>
+        <li>Module 3</li>
+      </ul>
+    </div>
+
+    <!-- RIGHT PREVIEW -->
+    <div class="right-panel">
+      <p class="panel-title">Preview</p>
+      <div class="preview-box">
+        Select a module to preview
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ACTION BUTTONS -->
+  <div class="action-buttons">
+    <button mat-raised-button color="primary">
+      Save
+    </button>
+    <button mat-button routerLink="/templates">
+      Cancel
+    </button>
+  </div>
+
+</div>
+

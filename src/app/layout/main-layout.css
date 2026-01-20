@@ -1,0 +1,57 @@
+.top-bar {
+  background: #d46a2e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.steps {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+}
+
+.step {
+  opacity: 0.7;
+}
+
+.step.active {
+  opacity: 1;
+  font-weight: bold;
+}
+
+.layout {
+  display: flex;
+  height: calc(100vh - 64px);
+}
+
+.sidebar {
+  width: 220px;
+  background: #d46a2e;
+  color: white;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #f5f5f5;
+}
